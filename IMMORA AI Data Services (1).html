@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IMMORA AI Data Services | AI Data Collection, Annotation & LLM Evaluation from India</title>
+<meta name="claude:search" content="Website for IMMORA AI Data Services, a Hyderabad-based B2B provider of AI data collection, image and video annotation, speech transcription and LLM evaluation. Visitors read about services, languages, industries and process, then send a project enquiry. Navy and blue enterprise design, similar to an AI data vendor site.">
+<meta name="description" content="IMMORA AI Data Services provides AI data collection, image and video annotation, multilingual speech processing and LLM/RLHF evaluation from Hyderabad, India.">
+<style>
+:root{
+  --bg:#ffffff;--bg2:#f3f6fb;--ink:#0b1b33;--muted:#53617a;--line:#dbe3ef;
+  --navy:#0a1730;--navy2:#10244a;--blue:#2d6cff;--blue2:#6aa0ff;--gold:#e0b95a;--card:#ffffff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--bg2:#0e1b30;--ink:#e8eefb;--muted:#9fb0cc;--line:#213352;--card:#102039;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1424;--bg2:#0e1b30;--ink:#e8eefb;--muted:#9fb0cc;--line:#213352;--card:#102039;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",Inter,system-ui,-apple-system,Roboto,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:60}
+h1,h2,h3{font-family:"Segoe UI Semibold","Segoe UI",Inter,system-ui,sans-serif;line-height:1.15;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--navy);color:#fff;border-bottom:1px solid #1d325c}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.14em;font-size:18px}
+.brand small{display:block;font-weight:400;letter-spacing:.08em;font-size:11px;color:#9fb6e6}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14.5px}
+nav a{color:#cfdcf7}nav a:hover{color:#fff}
+.btn{display:inline-block;padding:13px 24px;border-radius:8px;font-weight:600;font-size:15px;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--blue);color:#fff}.btn.p:hover{background:#4a82ff}
+.btn.o{border-color:#5d7fc4;color:#fff}.btn.o:hover{background:#ffffff14}
+.nav .btn{padding:9px 18px;font-size:14px}
+.menu{display:none;background:none;border:1px solid #3b5590;color:#fff;border-radius:8px;padding:8px 12px;font-size:14px}
+.hero{background:radial-gradient(1000px 500px at 80% 0,#1b3a7a55,transparent),var(--navy);color:#fff;padding:84px 0 96px}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:700}
+.hero p{font-size:19px;color:#bfd0f1;max-width:560px;margin:22px 0 32px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;font-size:13px;color:#9fb6e6}
+.chips span{border:1px solid #28427a;border-radius:99px;padding:5px 13px}
+.vis{width:100%;height:auto;border-radius:16px;border:1px solid #28427a;background:#0c1d3d}
+section{padding:88px 0}
+.alt{background:var(--bg2)}
+.h2{font-size:clamp(28px,3.6vw,40px);font-weight:700;max-width:720px}
+.lead{color:var(--muted);max-width:660px;margin:14px 0 44px;font-size:17px}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px}
+.card h3{font-size:20px;margin-bottom:6px}
+.card .ic{width:42px;height:42px;border-radius:10px;background:#2d6cff1f;color:var(--blue);display:grid;place-items:center;margin-bottom:18px}
+.card ul{margin:14px 0 0;padding:0;list-style:none;color:var(--muted);font-size:15px}
+.card li{padding:5px 0 5px 20px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:13px;width:8px;height:8px;border-radius:2px;background:var(--blue)}
+.lang{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.lang div{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:26px 18px;text-align:center}
+.lang b{display:block;font-size:30px;margin-bottom:4px}
+.lang span{color:var(--muted);font-size:14px}
+.note{margin-top:22px;color:var(--muted);font-size:15px}
+.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ind div{border:1px solid var(--line);border-left:3px solid var(--blue);background:var(--card);padding:18px;border-radius:10px;font-weight:600;font-size:15px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 28px}
+.why div{display:flex;gap:12px;align-items:flex-start;padding:6px 0}
+.why svg{flex:none;margin-top:3px;color:var(--blue)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 20px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;margin-bottom:14px}
+.step p{margin:0;font-size:15px}
+.ops{background:var(--navy);color:#fff;border-radius:18px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.ops p{color:#bfd0f1;margin:10px 0 0}
+.contact{background:var(--navy);color:#fff}
+.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.contact .lead{color:#bfd0f1}
+.tags{list-style:none;padding:0;margin:0;display:grid;gap:10px;color:#cfdcf7}
+.tags li{border-left:3px solid var(--blue);padding-left:14px}
+form{background:var(--card);color:var(--ink);border-radius:16px;padding:30px;display:grid;gap:16px}
+label{font-size:13.5px;font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus,.btn:focus-visible,a:focus-visible{outline:3px solid var(--blue2);outline-offset:2px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#ok{display:none;background:#2d6cff1f;border:1px solid var(--blue);border-radius:8px;padding:12px 14px;font-size:14.5px}
+footer{background:#071022;color:#9fb0cc;padding:44px 0 calc(34px + env(safe-area-inset-bottom,0px));font-size:14px}
+.f{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer a:hover{color:#fff}
+@media(max-width:900px){
+  .hgrid,.cgrid,.ops{grid-template-columns:1fr}
+  .g3,.g4,.why{grid-template-columns:1fr 1fr}.ind{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.lang{grid-template-columns:1fr 1fr}
+  .menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--navy);padding:14px 24px 22px;border-bottom:1px solid #1d325c}
+  nav.open{display:block}nav ul{flex-direction:column;gap:14px}.nav>.btn{display:none}
+  section{padding:64px 0}
+}
+@media(max-width:560px){.g3,.g4,.why,.ind,.steps,.r2{grid-template-columns:1fr}.hero{padding:56px 0 64px}.ops{padding:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap nav">
+  <a href="#top" class="brand" aria-label="IMMORA AI Data Services home">
+    <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="9" fill="#10244a"/><polyline points="8,24 19,10 30,24" fill="none" stroke="#e0b95a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><polyline points="13,24 19,17 25,24" fill="none" stroke="#6aa0ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="8" y1="24" x2="30" y2="24" stroke="#e0b95a" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>IMMORA<small>AI DATA SERVICES</small></span>
+  </a>
+  <nav id="nav"><ul>
+    <li><a href="#services">Services</a></li><li><a href="#languages">Languages</a></li><li><a href="#industries">Industries</a></li><li><a href="#why">Why IMMORA</a></li><li><a href="#process">How we work</a></li>
+  </ul></nav>
+  <a class="btn p" href="#contact">Request a quote</a>
+  <button class="menu" id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+</div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:96px">
+<div class="wrap hgrid">
+  <div>
+    <h1>Powering the Future of AI with High-Quality Human Data</h1>
+    <p>Scalable AI data collection, annotation, multilingual speech processing and LLM evaluation services from India.</p>
+    <div class="ctas"><a class="btn p" href="#contact">Partner With IMMORA</a><a class="btn o" href="#contact">Request a Project Quote</a></div>
+    <div class="chips"><span>Hyderabad, India</span><span>Human-in-the-loop</span><span>Multilingual</span></div>
+  </div>
+  <svg class="vis" viewBox="0 0 440 360" role="img" aria-label="Illustration of image annotation with bounding boxes, a speech waveform and ranked LLM responses">
+    <defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#17305f" stroke-width="1"/></pattern></defs>
+    <rect width="440" height="360" fill="url(#g)"/>
+    <rect x="24" y="24" width="250" height="170" rx="10" fill="#122a55"/>
+    <path d="M24 150 L90 110 L140 140 L200 90 L274 150 V184 a10 10 0 0 1 -10 10 H34 a10 10 0 0 1 -10 -10Z" fill="#1b3d7a"/>
+    <rect x="58" y="112" width="70" height="52" fill="none" stroke="#6aa0ff" stroke-width="2"/><rect x="58" y="98" width="52" height="14" fill="#6aa0ff"/><text x="63" y="109" font-size="10" fill="#0a1730" font-family="Segoe UI,Arial">vehicle</text>
+    <rect x="164" y="76" width="42" height="88" fill="none" stroke="#e0b95a" stroke-width="2"/><rect x="164" y="62" width="44" height="14" fill="#e0b95a"/><text x="169" y="73" font-size="10" fill="#0a1730" font-family="Segoe UI,Arial">person</text>
+    <rect x="224" y="118" width="38" height="40" fill="none" stroke="#5ee0b0" stroke-width="2"/><rect x="224" y="104" width="38" height="14" fill="#5ee0b0"/><text x="229" y="115" font-size="10" fill="#0a1730" font-family="Segoe UI,Arial">sign</text>
+    <rect x="290" y="24" width="126" height="170" rx="10" fill="#122a55"/>
+    <g fill="#6aa0ff"><rect x="300" y="100" width="5" height="16"/><rect x="311" y="80" width="5" height="56"/><rect x="322" y="62" width="5" height="92"/><rect x="333" y="88" width="5" height="40"/><rect x="344" y="52" width="5" height="112"/><rect x="355" y="76" width="5" height="64"/><rect x="366" y="92" width="5" height="32"/><rect x="377" y="70" width="5" height="76"/><rect x="388" y="98" width="5" height="20"/></g>
+    <text x="300" y="182" font-size="10" fill="#9fb6e6" font-family="Segoe UI,Arial">te · hi · en · ta</text>
+    <rect x="24" y="210" width="392" height="126" rx="10" fill="#122a55"/>
+    <text x="40" y="236" font-size="11" fill="#9fb6e6" font-family="Segoe UI,Arial">Response ranking</text>
+    <rect x="40" y="248" width="270" height="20" rx="5" fill="#2d6cff"/><text x="50" y="262" font-size="11" fill="#fff" font-family="Segoe UI,Arial">Response A · preferred</text>
+    <rect x="40" y="274" width="210" height="20" rx="5" fill="#1d4296"/><text x="50" y="288" font-size="11" fill="#cfdcf7" font-family="Segoe UI,Arial">Response B</text>
+    <rect x="40" y="300" width="150" height="20" rx="5" fill="#18356f"/><text x="50" y="314" font-size="11" fill="#9fb6e6" font-family="Segoe UI,Arial">Response C</text>
+    <circle cx="378" cy="292" r="22" fill="none" stroke="#5ee0b0" stroke-width="3"/><path d="M368 292 l7 7 l14 -15" fill="none" stroke="#5ee0b0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+  <h2 class="h2">AI data services built around human judgment</h2>
+  <p class="lead">From raw data collection to validated, model-ready datasets, our teams handle the human work that AI systems depend on.</p>
+  <div class="grid g3">
+    <article class="card"><div class="ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3.5"/></svg></div><h3>AI Data Collection</h3><ul><li>Image and video data collection</li><li>Telugu, Hindi and English speech recording</li><li>Conversational audio collection</li><li>Field data collection</li><li>Multilingual dataset creation</li></ul></article>
+    <article class="card"><div class="ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" stroke-dasharray="3 3"/><rect x="8" y="8" width="8" height="8"/></svg></div><h3>Image &amp; Video Annotation</h3><ul><li>Object detection and bounding boxes</li><li>Image classification</li><li>Video annotation and object tracking</li><li>Semantic segmentation</li><li>Quality assurance</li></ul></article>
+    <article class="card"><div class="ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M4 10v4M8 6v12M12 3v18M16 8v8M20 11v2"/></svg></div><h3>Audio &amp; Speech Services</h3><ul><li>Audio transcription</li><li>Speech annotation</li><li>Speaker diarization</li><li>Audio classification</li><li>Multilingual speech processing</li></ul></article>
+    <article class="card"><div class="ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>LLM &amp; RLHF Evaluation</h3><ul><li>Prompt and response writing</li><li>AI response evaluation</li><li>Response ranking and preference labeling</li><li>Model output assessment</li><li>Red-teaming and quality evaluation</li><li>Human-in-the-loop feedback</li></ul></article>
+    <article class="card"><div class="ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg></div><h3>Data Validation &amp; QA</h3><ul><li>Annotation quality checks</li><li>Data verification</li><li>Dataset cleaning</li><li>Multilingual quality assurance</li></ul></article>
+    <article class="card" style="background:var(--navy);color:#fff;border-color:var(--navy)"><h3>Need something specific?</h3><p style="color:#bfd0f1;margin:10px 0 22px">Tell us about your dataset or evaluation workflow and we will scope a custom project.</p><a class="btn p" href="#contact">Request a Project Quote</a></article>
+  </div>
+</div>
+</section>
+
+<section id="languages" class="alt">
+<div class="wrap">
+  <h2 class="h2">Indian-language capability, from Hyderabad</h2>
+  <p class="lead">Native-language contributors for speech, text and evaluation work.</p>
+  <div class="lang"><div><b>Telugu</b><span>తెలుగు</span></div><div><b>Hindi</b><span>हिन्दी</span></div><div><b>English</b><span>Indian and global</span></div><div><b>Tamil</b><span>தமிழ்</span></div></div>
+  <p class="note">Additional languages can be supported depending on project requirements.</p>
+</div>
+</section>
+
+<section id="industries">
+<div class="wrap">
+  <h2 class="h2">Industries we support</h2>
+  <p class="lead">Training and evaluation data for teams building AI across sectors.</p>
+  <div class="ind"><div>Generative AI and LLM companies</div><div>Conversational AI and voice assistants</div><div>Autonomous vehicles and computer vision</div><div>Robotics and manufacturing</div><div>Healthcare AI</div><div>Retail and e-commerce</div><div>Agriculture technology</div><div>Geospatial and mapping</div></div>
+</div>
+</section>
+
+<section id="why" class="alt">
+<div class="wrap">
+  <h2 class="h2">Why choose IMMORA?</h2>
+  <p class="lead">A focused, India-based team that treats data quality as the product.</p>
+  <div class="why">
+    <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.500l4 4 8-9"/></svg>India-based operations</div>
+    <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.500l4 4 8-9"/></svg>Access to multilingual contributors</div>
+    <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.500l4 4 8-9"/></svg>Flexible project-based workforce</div>
+    <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.500l4 4 8-9"/></svg>Human-in-the-loop workflows</div>
+    <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.500l4 4 8-9"/></svg>Quality-focused delivery</div>
+    <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.500l4 4 8-9"/></svg>Scalable project execution</div>
+    <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.500l4 4 8-9"/></svg>Flexible commercial models</div>
+  </div>
+</div>
+</section>
+
+<section id="process">
+<div class="wrap">
+  <h2 class="h2">How we work</h2>
+  <p class="lead">A clear workflow from first brief to delivered dataset.</p>
+  <div class="steps">
+    <div class="step"><p>Understand project requirements.</p></div>
+    <div class="step"><p>Design the data collection or annotation workflow.</p></div>
+    <div class="step"><p>Recruit and assign qualified contributors.</p></div>
+    <div class="step"><p>Execute data operations and quality checks.</p></div>
+    <div class="step"><p>Deliver validated datasets to clients.</p></div>
+  </div>
+  <div class="ops" style="margin-top:56px">
+    <div><h3 style="font-size:26px">Workforce &amp; operations</h3><p>IMMORA is an India-based AI data services initiative with access to a distributed contributor network.</p></div>
+    <div><p style="margin-top:0">Teams are assembled per project, so capacity scales with your requirements. We confirm timelines and capacity during scoping, before work begins.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap cgrid">
+  <div>
+    <h2 class="h2">Let’s Build Better AI Together</h2>
+    <p class="lead">Tell us what you are building. We will reply with next steps.</p>
+    <ul class="tags"><li>Business enquiries</li><li>Project partnerships</li><li>Vendor partnerships</li><li>Data collection opportunities</li></ul>
+    <p style="margin-top:28px;color:#9fb6e6;font-size:14px">Hyderabad, Telangana, India</p>
+  </div>
+  <form id="f" novalidate>
+    <div class="r2"><label>Name<input name="name" required autocomplete="name"></label><label>Company<input name="company" autocomplete="organization"></label></div>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Service required<select name="service"><option>AI Data Collection</option><option>Image &amp; Video Annotation</option><option>Audio &amp; Speech Services</option><option>LLM &amp; RLHF Evaluation</option><option>Data Validation &amp; QA</option><option>Vendor partnership</option><option>Other</option></select></label>
+    <label>Project description<textarea name="msg" rows="4" required></textarea></label>
+    <button class="btn p" type="submit">Send enquiry</button>
+    <div id="ok" role="status">Thank you. Your enquiry has been recorded.</div>
+  </form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap f">
+  <div><b style="color:#fff;letter-spacing:.14em">IMMORA AI DATA SERVICES</b><br>Human-powered data for AI. Hyderabad, Telangana, India.</div>
+  <div><a href="#services">Services</a> &nbsp; <a href="#languages">Languages</a> &nbsp; <a href="#industries">Industries</a> &nbsp; <a href="#contact">Contact</a></div>
+  <div style="width:100%;border-top:1px solid #16264a;padding-top:20px">© 2026 IMMORA AI Data Services. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+var mb=document.getElementById('mb'),nav=document.getElementById('nav');
+mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  if(!f.name.value.trim()||!f.email.value.trim()||!f.msg.value.trim()){f.reportValidity&&0;document.getElementById('ok').style.display='block';document.getElementById('ok').textContent='Please fill in name, email and project description.';return}
+  var ok=document.getElementById('ok');ok.textContent='Thank you. Your enquiry has been recorded.';ok.style.display='block';f.reset();
+});
+</script>
+</body>
+</html>
